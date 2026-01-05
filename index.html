@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maikol Muñoz - Taller de Pintura Acrílica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #ffffff; color: #222; }
+    nav { background: #111827; padding: 20px 0; position: sticky; top: 0; z-index: 10; }
+    nav .nav-container { width: 90%; margin: auto; display: flex; justify-content: space-between; align-items: center; }
+    nav .logo { color: #fff; font-size: 26px; font-weight: 700; }
+    nav ul { display: flex; gap: 25px; list-style: none; }
+    nav ul li a { color: #fff; text-decoration: none; font-weight: 600; }
+
+    header.hero { background: url('https://images.pexels.com/photos/2693212/pexels-photo-2693212.jpeg') center/cover no-repeat; height: 550px; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; padding: 20px; }
+    .hero h1 { font-size: 52px; font-weight: 700; }
+    .hero p { font-size: 20px; max-width: 700px; margin-top: 10px; }
+
+    .section { padding: 80px 0; }
+    .container { width: 90%; max-width: 1200px; margin: auto; }
+    h2 { font-size: 36px; text-align: center; margin-bottom: 40px; }
+
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .card { background: #fff; padding: 25px; border-radius: 15px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+
+    .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+    .img-wrapper { width: 100%; height: 250px; overflow: hidden; border-radius: 10px; }
+    .img-card { width: 100%; height: 100%; object-fit: cover; }
+
+    form { display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin: auto; }
+    form input, form textarea { padding: 12px; border-radius: 8px; border: 1px solid #ccc; font-size: 16px; }
+    form button { padding: 12px; background: #111827; color: #fff; border: none; border-radius: 8px; font-size: 18px; cursor: pointer; }
+
+    footer { background: #111827; color: #fff; text-align: center; padding: 20px 0; margin-top: 40px; }
+
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <h2 class="logo">🎨 Taller de Pintura</h2>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#clases">Trabajos</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-container">
+    <h1 style="color: #000000;">Descubre tu Artista Interior</h1>
+    <p style="color: #000000;">Aprende técnicas de pintura acrílica en un ambiente creativo y acogedor.</p>
+  </div>
+</header>
+
+<section id="sobre" class="section">
+  <div class="container">
+    <h2>Un Espacio para Crear</h2>
+    <div class="grid-4">
+      <div class="card">🎨<h5>Técnicas Profesionales</h5><p>Desde lo básico hasta técnicas avanzadas.</p></div>
+      <div class="card">👥<h5>Clases Pequeñas</h5><p>Atención personalizada en grupos reducidos.</p></div>
+      <div class="card">🏅<h5>Instructores Expertos</h5><p>Artistas con años de experiencia.</p></div>
+      <div class="card">💡<h5>Ambiente Creativo</h5><p>Un espacio inspirador para crear.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="clases" class="section bg-light">
+  <div class="container">
+    <h2>Nuestros Trabajos</h2>
+    <div class="row">
+      <div class="card"><div class="img-wrapper"><img class="img-card" src="https://static.wixstatic.com/media/4ab1eb_939554b05af9402a9c0e3f40de9760ed~mv2.jpg" alt=""></div><h5>Pintura Terminada</h5><p>Revisión y detalles antes de la entrega.</p></div>
+      <div class="card"><div class="img-wrapper"><img class="img-card" src="https://inarquia.es/wp-content/uploads/botes-pintura.jpg" alt=""></div><h5>Pintura Acrílica</h5><p>Ideal para principiantes.</p></div>
+      <div class="card"><div class="img-wrapper"><img class="img-card" src="https://media.istockphoto.com/id/113722870/es/foto/manos-pintadas.jpg?s=612x612&w=0&k=20&c=Xsg2IDomwiizvs-W1jrGO0o7TG9QBLDaQuFpOIkozLg=" alt=""></div><h5>Arte Abstracto</h5><p>Técnicas modernas con texturas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="section">
+  <div class="container">
+    <h2>Galería de Creaciones</h2>
+    <div class="row">
+      <div class="card"><div class="img-wrapper"><img class="img-card" src="https://vitacuracultura.cl/wp-content/uploads/2020/08/PinturaVitamayor2020Portada.jpg"></div></div>
+      <div class="card"><div class="img-wrapper"><img class="img-card" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVTxBcHOsN6dNTHb593AIk78K4kNTdzUZNKA&s"></div></div>
+      <div class="card"><div class="img-wrapper"><img class="img-card" src="https://www.decoracionbeltran.com/70449-superlarge_default/cuadro-abstracto-pintado-en-acrilicos-actio-i.jpg"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="section bg-light">
+  <div class="container">
+    <h2>Conecta con Nosotros</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea rows="3" placeholder="Tu mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</section>
+
+<footer><p>&copy; 2025 Taller de Pintura Acrílica — Inspirando creatividad en cada trazo.</p></footer>
+
+</body>
+</html>
